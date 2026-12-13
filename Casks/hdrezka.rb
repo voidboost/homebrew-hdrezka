@@ -1,6 +1,6 @@
 cask "hdrezka" do
-  version "1.0.82"
-  sha256 "7908ff63c14ec7b4029412b21c1536b5f626d174873240654cf76b52ea9e9fc0"
+  version "1.0.83"
+  sha256 "aaf7da837dc3f9b90ce8b360ae099ea3ed3e630978fe0fb2b4c94cf7c2058763"
 
   url "https://github.com/voidboost/hdrezka-swiftui/releases/download/#{version}/HDrezka.dmg"
 
